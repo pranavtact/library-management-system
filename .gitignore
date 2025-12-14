@@ -1,0 +1,21 @@
+# Build output
+bin/
+out/
+*.class
+*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (for local development only)
+lib/log4j*.jar
